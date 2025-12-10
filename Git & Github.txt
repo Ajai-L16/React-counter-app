@@ -1,0 +1,31 @@
+M.E.R.N
+
+in terminal:
+	cd ./ ->current directory
+	cd ./demo -> move to demo directory (or) cd demo
+(in demo) ls (or) dir -> list  all in demo directory
+	cd ./../ ->move back (or) cd ..
+	mkdir demoII -> create a new folder (demoII -> folder name)
+	ni text.txt --> to create a file
+	
+
+how to commit locally:
+	git init
+	git add .
+	git commit -m "message"
+
+how to create a repository there in the git hub:
+	just publish it.
+
+how to check branch:
+	git branch
+
+how to create new branch:
+	git branch branchname
+	git checkout -b my-branch-name -> create and move to the branch
+	git switch -c my-branch-name
+
+	git push -u origin my-branch-name -> to push it to the github
+
+
+
